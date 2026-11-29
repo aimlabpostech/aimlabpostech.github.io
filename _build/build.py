@@ -314,7 +314,6 @@ STUDENTS = [
     ("Yoojin Jeong", "M.S. student, Industrial Data Science", "y8jin@postech.ac.kr", 2025),
     ("Jiwon Park", "M.S. student, Industrial Data Science", "jiwon23@postech.ac.kr", 2025),
     ("Jaehun Hwang", "M.S. student, Industrial & Management Engineering", "jaehunh@postech.ac.kr", 2025),
-    ("Dongseok Seo", "M.S. student, Industrial & Management Engineering", "seods99@postech.ac.kr", 2025),
     ("Hyovin Park", "M.S. student, Industrial & Management Engineering", "hvpark19@postech.ac.kr", 2025),
     ("Keonwoo Park", "M.S. student, Industrial & Management Engineering", "pkwoo2001@postech.ac.kr", 2025),
     ("Jihyun Park", "M.S. student, Industrial & Management Engineering", "jihyun03140@postech.ac.kr", 2025),
@@ -342,7 +341,10 @@ PHD_ALUMNI = [
     ("2018", "Minsu Cho", "Kwangwoon University"),
 ]
 
+# The alumni page lists master's graduates by name only; year and destination are
+# kept here for ordering and future use but are not displayed.
 MS_ALUMNI = [
+    ("", "Dongseok Seo", "&mdash;"),
     ("2026", "Hyunjun Jung", "POSTECH (Ph.D. programme)"),
     ("2026", "Sohyeon Lee", "&mdash;"),
     ("2026", "Kina Park", "&mdash;"),
@@ -1077,9 +1079,7 @@ def build_members_alumni():
     phds = "\n".join(
         f"        <tr><td>{y}</td><td>{n}</td><td>{d}</td></tr>" for y, n, d in PHD_ALUMNI
     )
-    ms = "\n".join(
-        f"        <tr><td>{y}</td><td>{n}</td><td>{d}</td></tr>" for y, n, d in MS_ALUMNI
-    )
+    ms = "\n".join(f"      <li>{n}</li>" for _, n, _ in MS_ALUMNI)
     return member_page("members/alumni/index.html", f"""
 <section class="section">
   <div class="wrap">
@@ -1104,14 +1104,9 @@ def build_members_alumni():
     </div>
 
     <h2 class="member-group" style="margin-top:56px">Master's <span>{len(MS_ALUMNI)}</span></h2>
-    <div class="table-scroll">
-      <table>
-        <thead><tr><th>Year</th><th>Name</th><th>Now at</th></tr></thead>
-        <tbody>
+    <ul class="name-list">
 {ms}
-        </tbody>
-      </table>
-    </div>
+    </ul>
   </div>
 </section>
 """)
