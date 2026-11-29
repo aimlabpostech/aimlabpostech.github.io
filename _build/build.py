@@ -326,7 +326,7 @@ STUDENTS = [
 
 POSTDOC_ALUMNI = [
     ("Jitaek Lim", "2023&ndash;2024", "KISTI"),
-    ("Hyunyoung Ryu", "2021", "POSTECH Future City Open Innovation Center"),
+    ("Hyunyoung Ryu", "2023&ndash;2025", "KAIST"),
     ("Seongcheol Hong", "2014&ndash;2016", "&mdash;"),
     ("Bernardo Nugroho Yahya", "2012&ndash;2013", "Hankuk University of Foreign Studies"),
 ]
@@ -342,7 +342,8 @@ PHD_ALUMNI = [
 ]
 
 # The alumni page lists master's graduates by name only; year and destination are
-# not displayed, only written as hidden data-year / data-now attributes.
+# not displayed, only written as hidden data-grad / data-now attributes
+# (not data-year: main.js rewrites every [data-year] element with the current year).
 MS_ALUMNI = [
     ("2027", "Dongseok Seo", "&mdash;"),
     ("2026", "Hyunjun Jung", "POSTECH (Ph.D. programme)"),
@@ -1081,7 +1082,7 @@ def build_members_alumni():
     def ms_item(y, n, d):
         # Year and destination are not shown on the page; they are kept in the markup
         # as data attributes so the record survives in the HTML.
-        attrs = (f' data-year="{y}"' if y else "") + (f' data-now="{d}"' if d and d != "&mdash;" else "")
+        attrs = (f' data-grad="{y}"' if y else "") + (f' data-now="{d}"' if d and d != "&mdash;" else "")
         return f"      <li{attrs}>{n}</li>"
 
     ms = "\n".join(ms_item(*a) for a in MS_ALUMNI)
