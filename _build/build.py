@@ -448,7 +448,7 @@ ONGOING_PROJECTS = [
      "Research Centre", "2024.06 &ndash; 2028.02", "Glocal University 30",
      "Operation of the lab's international research centre for data and process science."),
     ("Process-mining-converged AI for smart factory operation",
-     "Process Mining &middot; Manufacturing", "2025.01 &ndash; 2025.12",
+     "Process Mining &middot; Manufacturing", "2025.01 &ndash; 2026.12",
      "Korea Technology and Information Promotion Agency for SMEs",
      "Development and demonstration of AI-based smart factory operating technology for digital "
      "transformation in manufacturing."),
