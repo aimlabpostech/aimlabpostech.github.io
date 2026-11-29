@@ -457,7 +457,7 @@ ONGOING_PROJECTS = [
      "Personalisation of the SSF SHOP storefront &mdash; ranking the products and content on the main "
      "page for each shopper."),
     ("AI-based OTT user and content analytics and video recommendation",
-     "Recommender Systems", "2025.01 &ndash; 2025.12",
+     "Recommender Systems", "2025.01 &ndash; 2027.12",
      "Institute for Information &amp; Communications Technology Planning &amp; Evaluation",
      "Analysis of viewing behaviour and content metadata to drive a video recommendation engine."),
 ]
