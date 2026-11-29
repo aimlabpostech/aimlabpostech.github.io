@@ -2129,5 +2129,23 @@
       "The work was recognized for its end-to-end approach from financial relationship modeling and account prioritization to evidence-grounded investigation."
     ],
     "nimg": 4
+  },
+  {
+    "no": "n2026-09-20",
+    "cat": "News",
+    "date": "2026.09.20",
+    "title": "AIM 연구실, 국가 AI 연구센터 CANOR 참여",
+    "paras": [
+      "POSTECH 산업경영공학과가 과학기술정보통신부와 한국연구재단의 「2026년도 AI 기반 대학 과학기술 혁신사업(AI4S&T)」에 선정되어 ‘AI 기반 차세대 Operations Research 연구센터(CANOR)’가 출범하였습니다. 센터는 김병인 교수가 책임교수를 맡아 2026년 8월부터 2032년 7월까지 6년간 총 126억 원 규모로 운영되며, 송민석 교수는 참여교수로 함께합니다.",
+      "CANOR는 AI를 예측에서 실행 가능한 의사결정으로 확장하는 ‘Optimization Intelligence’를 목표로, 능동적 문제 정의, OR 파운데이션 모델 개발, AI for Optimization 연구를 수행하고 그 성과를 철강·반도체·금융 등 산업 현장에서 검증합니다.",
+      "AIM 연구실은 이 센터에서 OR 문제를 풀 수 있는 AI Agentic Framework에 대한 연구를 수행합니다."
+    ],
+    "title_en": "AIM Lab Joins CANOR, a National AI Research Center for Next-Generation Operations Research",
+    "paras_en": [
+      "POSTECH's Department of Industrial and Management Engineering has been selected for the 2026 AI-Based University Science and Technology Innovation Program (AI4S&T) of the Ministry of Science and ICT and the National Research Foundation of Korea, launching the Center for AI-Driven Next-Generation Operations Research (CANOR). Led by Prof. Byung-In Kim, the centre runs for six years, from August 2026 to July 2032, with total funding of KRW 12.6 billion. Prof. Minseok Song takes part as a participating professor.",
+      "CANOR pursues “Optimization Intelligence”: extending AI from prediction to executable decision-making. Its research covers active problem definition, operations research foundation models and AI for optimization, validated in industries such as steel, semiconductors and finance.",
+      "Within the centre, the AIM Lab studies agentic AI frameworks that can solve operations research problems."
+    ],
+    "nimg": 0
   }
 ]

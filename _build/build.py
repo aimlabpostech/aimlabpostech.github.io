@@ -432,6 +432,11 @@ NEWS_TAGS = {"Notice": "Notice", "News": "News"}
 # Projects
 # --------------------------------------------------------------------------
 ONGOING_PROJECTS = [
+    ("Center for AI-Driven Next-Generation Operations Research (CANOR)",
+     "Research Centre &middot; AI for OR", "2026.08 &ndash; 2032.07",
+     "Ministry of Science and ICT &middot; National Research Foundation of Korea",
+     "A national AI research centre in POSTECH IME, led by Prof. Byung-In Kim. The lab studies agentic AI "
+     "frameworks that can solve operations research problems."),
     ("Manufacturing Foundation Model", "Large Language Models",
      "2025.09 &ndash; 2029.12", "Ministry of Trade, Industry and Energy",
      "A national programme with Seoul National University and KAIST to build foundation models for "
@@ -1774,6 +1779,7 @@ def main():
         "n2026-09-01": "/members/students/",
         "n2026-09-03": "/publications/journal/",
         "n2025-09-15": "https://www.newsian.co.kr/news/articleView.html?idxno=82247",
+        "n2026-09-20": "https://canor.postech.ac.kr/CANOR2026/index.do",
         "n2026-08-24": "https://postech.ac.kr/kor/newscenter/university-news.do?mode=view&amp;articleNo=48749",
     }
     for post in news:
