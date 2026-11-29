@@ -1,5 +1,15 @@
 [
  {
+  "sy": 2026,
+  "sm": 4,
+  "ey": 2026,
+  "em": 8,
+  "period": "2026.04 – 2026.08",
+  "title": "Camera-based object speed inference and VLM-linked metadata generation module",
+  "funder": "LG Electronics",
+  "role": "PI"
+ },
+ {
   "sy": 2022,
   "sm": 6,
   "ey": 2025,
