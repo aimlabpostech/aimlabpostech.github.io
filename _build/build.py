@@ -310,7 +310,7 @@ STUDENTS = [
     ("Seunguk Kang", "Ph.D. student, Industrial & Management Engineering", "kangsu@postech.ac.kr", 2025),
     ("Gyeunggeun Doh", "Ph.D. student, Industrial & Management Engineering", "doh2629@postech.ac.kr", 2025),
     ("Kongdan Zhou", "Ph.D. student, Industrial & Management Engineering", "kdzhou@postech.ac.kr", 2026),
-    ("Hyunjun Jung", "Ph.D. student, Industrial & Management Engineering", "jhj1769@postech.ac.kr", 2026),
+    ("Hyunjun Jung", "Ph.D. student, AX Graduate School (Applied AI)", "jhj1769@postech.ac.kr", 2026),
     ("Yoojin Jeong", "M.S. student, Industrial Data Science", "y8jin@postech.ac.kr", 2025),
     ("Jiwon Park", "M.S. student, Industrial Data Science", "jiwon23@postech.ac.kr", 2025),
     ("Jaehun Hwang", "M.S. student, Industrial & Management Engineering", "jaehunh@postech.ac.kr", 2025),
@@ -321,7 +321,7 @@ STUDENTS = [
     ("Hyeongkyeong Lee", "M.S. student, Industrial & Management Engineering", "hk.lee@postech.ac.kr", 2025),
     ("Sunah Min", "M.S. student, Social Data Science", "sunahmin@postech.ac.kr", 2025),
     ("Ingon Chu", "M.S. student, Defense Science and Technology", "chuingon1226@postech.ac.kr", 2026),
-    ("Heeryeong Park", "M.S. student, Industrial & Management Engineering", "hee010505@postech.ac.kr", 2026),
+    ("Heeryeong Park", "M.S. student, AX Graduate School (Applied AI)", "hee010505@postech.ac.kr", 2026),
 ]
 
 POSTDOC_ALUMNI = [
