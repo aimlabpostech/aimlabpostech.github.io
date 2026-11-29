@@ -342,9 +342,9 @@ PHD_ALUMNI = [
 ]
 
 # The alumni page lists master's graduates by name only; year and destination are
-# kept here for ordering and future use but are not displayed.
+# not displayed, only written as hidden data-year / data-now attributes.
 MS_ALUMNI = [
-    ("", "Dongseok Seo", "&mdash;"),
+    ("2027", "Dongseok Seo", "&mdash;"),
     ("2026", "Hyunjun Jung", "POSTECH (Ph.D. programme)"),
     ("2026", "Sohyeon Lee", "&mdash;"),
     ("2026", "Kina Park", "&mdash;"),
@@ -360,7 +360,6 @@ MS_ALUMNI = [
     ("2023", "Soohyeon Hwang", "Hankookilbo"),
     ("2022", "Virda Setyani", "Evermos"),
     ("2022", "Jaemin Shin", "TmaxSoft"),
-    ("2022", "Yunhui Jang", "POSTECH"),
     ("2022", "Junhyun Park", "UPSTAGE"),
     ("2022", "Youngseok Jang", "Riiid"),
     ("2022", "Minchul Jeong", "Fitogether"),
@@ -1079,7 +1078,13 @@ def build_members_alumni():
     phds = "\n".join(
         f"        <tr><td>{y}</td><td>{n}</td><td>{d}</td></tr>" for y, n, d in PHD_ALUMNI
     )
-    ms = "\n".join(f"      <li>{n}</li>" for _, n, _ in MS_ALUMNI)
+    def ms_item(y, n, d):
+        # Year and destination are not shown on the page; they are kept in the markup
+        # as data attributes so the record survives in the HTML.
+        attrs = (f' data-year="{y}"' if y else "") + (f' data-now="{d}"' if d and d != "&mdash;" else "")
+        return f"      <li{attrs}>{n}</li>"
+
+    ms = "\n".join(ms_item(*a) for a in MS_ALUMNI)
     return member_page("members/alumni/index.html", f"""
 <section class="section">
   <div class="wrap">
