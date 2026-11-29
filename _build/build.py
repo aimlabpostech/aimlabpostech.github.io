@@ -326,7 +326,7 @@ STUDENTS = [
 
 POSTDOC_ALUMNI = [
     ("Jitaek Lim", "2023&ndash;2024", "KISTI"),
-    ("Hyunyoung Ryu", "2023&ndash;2025", "KAIST"),
+    ("Hyunyoung Ryu", "2021&ndash;2025", "KAIST"),
     ("Seongcheol Hong", "2014&ndash;2016", "&mdash;"),
     ("Bernardo Nugroho Yahya", "2012&ndash;2013", "Hankuk University of Foreign Studies"),
 ]
